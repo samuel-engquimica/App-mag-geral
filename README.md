@@ -1,0 +1,1 @@
+# App-mag-geral
